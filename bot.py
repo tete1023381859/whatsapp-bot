@@ -7,9 +7,11 @@ app = Flask(__name__)
 # ===============================
 # CONFIGURACIÓN WHATSAPP
 # ===============================
-VERIFY_TOKEN = "lotesbot"
-WHATSAPP_TOKEN = "EAATz5zZBFCUEBQzKuiV2fQGFHPZCNaVlth6FigFUyCgUKDpgvZCcm7TgrZBZCKHMRqCe1PQqKXBgg8T33fo1a36h09NwRwzMaltdZASPGajJhkOssHaPe2KOAM5ZAuFZBLXcr25yDEaiZCupsCcrs5wTtJE0KbjwnExONA7wTf6tu6bxYqXGJm2qNX1LMgY0N5nqGlbCMsg0mZCDGb2mZBDI4CeZAxRbZBvtJc3OaZBXmWvm5pOLyDEBijYu3xDx4u5qjYp7vgiFLqXTtYKabbyJy9KValEMfCLgZDZD"
-PHONE_NUMBER_ID = "953817484488040"
+import os
+
+VERIFY_TOKEN = os.environ.get("VERIFY_TOKEN")
+WHATSAPP_TOKEN = os.environ.get("WHATSAPP_TOKEN")
+PHONE_NUMBER_ID = os.environ.get("PHONE_NUMBER_ID")
 
 NUMERO_VENDEDOR = "573024751593"
 
@@ -131,7 +133,7 @@ lotes = {
 ),
 "video":"https://res.cloudinary.com/dkkt92sjo/video/upload/WhatsApp_Video_2026-02-07_at_4.11.24_PM_jrzh3o.mp4",
 "imagenes":[
-    "hhttps://i.imgur.com/hy0cZVq.jpeg",
+    "https://i.imgur.com/hy0cZVq.jpeg",
     "https://i.imgur.com/T2OcVKj.jpeg"
 ],
 
@@ -405,5 +407,5 @@ def webhook():
 
 if __name__=="__main__":
     print("🤖 Bot iniciado")
-    app.run(port=5000)
-
+    port = int(os.environ.get("PORT", 5000))
+    app.run(host="0.0.0.0", port=port)
