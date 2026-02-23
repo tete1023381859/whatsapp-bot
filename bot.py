@@ -31,8 +31,8 @@ MENU_LOTES = (
     "   6️⃣ Lote 1.001 m² 🎥🖼️\n"
     "   7️⃣ Lote 1107 m² 🎥🖼️\n"
     "   8️⃣ Lote 2657 m² 🎥🖼️\n"
-    "   9️⃣ Lote 6 🎥🖼️\n"
-    "   🔟 Lote 1107 m² 🎥🖼️"
+    "   9️⃣ Lote no disponible 🎥🖼️\n"
+    "   🔟 Lote no disponeble 🎥🖼️"
 )
 
 # ===============================
@@ -145,7 +145,7 @@ lotes = {
 "nombre":"Lote 1107 m²",
 "ubicacion":"Vereda Pitala",
 "tamano":"1107 m²",
-"precio":"$180.000.000 COP",
+"precio":"$140.000.000 COP",
 "descripcion":(
     "📄 Escritura pública individual.\n"
     "🏗️ Libertad total de construcción.\n"
@@ -221,7 +221,7 @@ lotes = {
 
 "8":{
 "proyecto":"Proyecto Diamante",
-"nombre":"Lote 5",
+"nombre":"no disponible",
 "ubicacion":"Vereda Lucerna",
 "tamano":"400 m²",
 "precio":"$130.000.000 COP",
